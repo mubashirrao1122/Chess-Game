@@ -23,7 +23,7 @@ A real-time multiplayer chess game built with Python, featuring a client-server 
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/yourusername/chess-game.git
+git clone https://github.com/mubashirrao1122/chess-game.git
 cd chess-game
 ```
 
@@ -108,4 +108,5 @@ Created by Mubashir
 
 - Chess piece graphics from various open-source chess sets
 - Sound effects from freesound.org
+
 - Built with Python, Pygame, and python-chess
